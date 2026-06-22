@@ -178,3 +178,7 @@ This project uses external APIs. To run the application reliably:
 3. Ensure API requests use HTTPS endpoints.
 
 ---
+
+## 👨‍💻 Author
+
+**Kanav Garg**
