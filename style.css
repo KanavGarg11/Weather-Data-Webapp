@@ -1,0 +1,339 @@
+body
+{
+    margin : 0px ;
+    border : 0PX ;
+    padding : 0px ;
+    background : rgb(244, 77, 65) ;
+}
+
+/*--------------------------------------------------*/
+
+
+.navbar
+{
+    height : 60px ;
+    background : rgb(82, 28, 13) ;
+    color : rgb(244, 231, 225) ;
+    display : flex ;
+    justify-content : center ;
+    align-items : center ;
+    font-weight : bold ;
+    font-size : 30px ;
+}
+
+/*--------------------------------------------------*/
+
+
+.search_section
+{
+    display : flex ;
+    flex-direction : column ;
+    align-items : center ;
+    border-bottom : 1px solid black ;
+    justify-content : space-evenly ;
+    height : 120px ;
+
+    font-weight : bold ;
+    font-size : 25px ;
+
+    position : relative ;
+}
+
+.input_bar
+{
+    display : flex ;
+    align-items : center ;
+}
+
+#city_input
+{
+    width : 300px ;
+    height : 30px ;
+    border-radius :0px 10px 10px 0px ;
+    font-size : 20px ;
+    padding-left : 10px ; 
+    font-weight : bold ;
+}
+
+.loc_img
+{
+    height : 32px ;
+    width : 30px ;
+    border-radius : 10px 0px 0px 10px ;
+    border : 2px solid black ;
+    border-right : none ;
+}
+
+#city_input::placeholder
+{
+    padding-left : 30px ;
+}
+
+.search_button
+{
+    height : 33px ;
+    width : 80px ;
+    margin-left : 10px ;
+    border-radius : 10px ;
+
+    background : rgb(255, 155, 69) ;
+    color : white ;
+
+    font-weight : bold ;
+    font-size : 17px ;
+}
+
+.refresh_image
+{
+    height : 50px ;
+    width : 50px ;
+    background-image : url("https://www.shutterstock.com/image-illustration/tick-mark-icon-isolated-on-260nw-1445433896.jpg") ;
+    background-size  : cover ;
+    border-radius : 100% ;
+    position : absolute ;
+
+    right : 470px ;
+    top :50px ;
+}
+
+.rotation_class
+{
+    animation : rotation 0.75s linear infinite ;
+}
+
+@keyframes rotation
+{
+    from
+    {
+        background-image : url("https://static.vecteezy.com/system/resources/thumbnails/044/812/068/small/circular-refresh-arrow-icon-on-transparent-background-png.png") ;
+        transform : rotateZ(0deg) ;
+    }
+    to
+    {
+        background-image : url("https://static.vecteezy.com/system/resources/thumbnails/044/812/068/small/circular-refresh-arrow-icon-on-transparent-background-png.png") ;
+        transform : rotateZ(360deg) ;
+    }
+}
+
+/*--------------------------------------------------*/
+
+.main
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 0px;
+
+    padding-top : 20px ;
+}
+
+.grid_box
+{
+    display : flex ;
+    align-items : center ;
+    justify-content : center ;
+}
+
+.weather_card
+{
+    height : 220px ;
+    width : 390px ;
+    border : 3px solid black ;
+    margin-top : 10px ;
+    margin-bottom : 10px ;
+    background : black ;
+    color : white ;
+}
+
+/*--------------------------------------------------*/
+
+/*---------COMMON STYLING---------*/
+
+.heading
+{
+    display : flex ;
+    align-items : center ;
+    justify-content : center ;
+    color : rgb(255, 200, 0) ;
+    font-weight : bold ;
+    font-size : 30px ;
+    text-decoration : underline ;
+    height : 40px ;
+}
+
+.content
+{
+    display : flex ;
+    flex-direction : column ;
+    justify-content : space-evenly ;
+    align-items : center ;
+
+    height : 180px ;
+}
+
+/*--------------------------------------------------*/
+
+/*--------TEMPERATURE STYLING---------*/
+
+
+.temp_card
+{
+    background-image : url("https://t3.ftcdn.net/jpg/01/64/77/08/360_F_164770805_YkqQrnplSGNJwcPLHIiOlrc5g3EspU4E.jpg") ;
+    background-size : cover ;
+}
+
+.temp_heading
+{
+    font-size : 26px ;
+
+    color : black ;
+    font-weight : bold ;
+}
+
+.temp_value
+{
+    font-weight : bold ;
+    font-size : 40px ;
+    
+    color : rgb(255, 94, 0) ;
+}
+
+/*--------------------------------------------------*/
+
+/*--------RAIN STYLING---------*/
+
+.rain_card
+{
+    background-image : url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI4l1GHWwcx8FM0aw3nbql2LGXd2fcztv_8g&s") ;
+    background-size : cover ;
+}
+
+.rain_heading
+{
+    font-size : 30px ;
+}
+
+.rain_value
+{
+    font-size : 35px ;
+    font-weight : bold ;
+    color : rgb(184, 184, 255) ;
+}
+
+/*--------------------------------------------------*/
+
+/*--------WIND STYLING---------*/
+
+.wind_card
+{
+    background-image : url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6XTZSZwPlgmskQnmgpb7_oMMDOAPC7kAM_w&s") ;
+    background-size : cover ;
+}
+
+.wind_heading
+{
+    font-size : 30px ;
+}
+
+.wind_value
+{
+    font-size : 35px ;
+    font-weight : bold ;
+    color : rgb(206, 121, 1) ;
+}
+
+/*--------------------------------------------------*/
+
+/*--------AQI STYLING---------*/
+
+.aqi_card
+{
+    background-image : url("https://w0.peakpx.com/wallpaper/348/257/HD-wallpaper-blue-sky-and-chimney-green-leaves-and-fresh-air-leaves-green-air-nature-sky-blue.jpg") ;
+    background-size : cover ;
+}
+
+.aqi_heading
+{
+    font-size : 30px ;
+    color : black ;
+}
+
+.aqi_value
+{
+    font-size : 35px ;
+    font-weight : bold ;
+    color : rgb(206, 28, 1) ;
+}
+
+/*--------------------------------------------------*/
+
+/*--------AQI STYLING---------*/
+
+.humidity_card
+{
+    background-image : url("https://t3.ftcdn.net/jpg/02/30/99/90/360_F_230999022_cTneEPN2CxRwdrFVFpjdlAEZIlf6wErO.jpg") ;
+    background-size : cover ;
+}
+
+.humidity_heading
+{
+    font-size : 30px ;
+}
+
+.humidity_value
+{
+    font-size : 35px ;
+    font-weight : bold ;
+    color : rgb(11, 231, 227) ;
+}
+
+/*--------------------------------------------------*/
+
+/*--------OVERVIEW STYLING---------*/
+
+.overview_card
+{
+    background-image : url("https://www.shutterstock.com/image-photo/closeup-question-mark-sign-on-260nw-2380559997.jpg") ;
+    background-size : cover ;
+}
+
+.overview_content
+{
+    font-size : 35px ;
+    font-weight : bold ;
+    color : rgb(153, 36, 36) ;
+}
+
+/*--------------------------------------------------*/
+
+.main
+{
+    position : relative ;
+}
+
+.default_screen
+{
+    position : absolute ;
+    height : 100% ;
+    width : 100% ;
+    z-index : 10 ;
+    background : rgb(244, 77, 65) ;
+
+    display : flex ;
+    align-items : center ;
+    justify-content : center ;
+
+    font-weight : bold ;
+    font-size : 30px ;
+}
+
+.city_name
+{
+    position : absolute ;
+    z-index : 5 ;
+
+    left : 150px ;
+    color : white ;
+    font-weight : bold ;
+    font-size : 50px ;
+}

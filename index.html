@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Kanav</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    
+    <div class = "navbar">
+        Weather App
+    </div>
+
+
+    <div class = "search_section">
+        
+        <label for = "city_input">Enter City :</label>
+
+        <div class = "input_bar">
+            <img class = "loc_img" src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTmeI4A6L94MpS3rp_JMCkLQkWIUtXp0ZhHg&s">
+            <input type = "text" id = "city_input" placeholder = "Enter City Name">
+            <button class = "search_button">Search</button>
+        </div>
+
+        <div class = "refresh_image"></div>
+
+        <div class = "city_name">
+        </div>
+
+    </div>
+
+
+    <div class="main">
+
+        <div class="grid_box">
+            <div class = "weather_card temp_card">
+
+                <div class = "heading" style = "color:rgb(255, 85, 0);">
+                    Temperature
+                </div>
+
+                <div class = "content">
+                    <div class = "cel_heading temp_heading">Celsius : <span class = "cel_value temp_value">48</span> deg</div>
+                    <div class = "far_heading temp_heading">Farenheit : <span class = "far_value temp_value">53</span> deg</div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="grid_box">
+            <div class = "weather_card overview_card">
+
+                <div class = "heading" style = "color:rgb(52, 6, 6) ;">
+                    Current Weather
+                </div>
+
+                <div class = "content overview_content">
+                    Partly Cloudy
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="grid_box">
+            <div class = "weather_card rain_card">
+
+                <div class = "heading" style = "color:rgb(79, 187, 255);">
+                    Rain Condition
+                </div>
+
+                <div class = "content">
+                    <div class = "rain_heading">Chances Of Rain</div>
+                    <div class = "rain_value">67 %</div>
+                </div>
+
+                
+            </div>
+        </div>
+
+        <div class="grid_box">
+            <div class = "weather_card wind_card">
+
+                <div class = "heading" style = "color:rgb(151, 226, 253);">
+                    Wind Condition
+                </div>
+
+                <div class = "content">
+                   <div class = "wind_heading">Wind Speed</div>
+                   <div class = "wind_value">121 mph</div>
+                </div>
+
+                
+            </div>
+        </div>
+
+        <div class="grid_box">
+            <div class = "weather_card aqi_card">
+
+                <div class = "heading" style = "color:rgb(216, 15, 116);">
+                    AQI Level
+                </div>
+
+                <div class = "content">
+                    <div class = "aqi_heading">Global AQI Index</div>
+                    <div class = "aqi_value">93</div>
+                </div>
+
+                
+            </div>
+        </div>
+
+        <div class="grid_box">
+            <div class = "weather_card humidity_card">
+
+                <div class = "heading" style = "color:rgb(255, 51, 0);">
+                    Humidity
+                </div>
+
+                <div class = "content">
+                    <div class = "humidity_heading">Humidity Index</div>
+                    <div class = "humidity_value">71</div>
+                </div>
+
+                
+            </div>
+        </div>
+
+        <div class = "default_screen">
+            <div class = "default_content">
+                -- SELECT A CITY TO PROCEED --
+            </div>
+        </div>
+
+    </div>
+
+    <script src = "script.js"></script>
+</body>
+</html>
