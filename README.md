@@ -65,11 +65,9 @@ A modern and visually engaging **Weather Dashboard** built using **HTML, CSS, an
 
 ## 📸 Application Preview
 
-```md
 ![Weather Result](images/preview_image_1.png)
 
 ![Weather Search](images/preview_image_2.png)
-```
 
 ---
 
